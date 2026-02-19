@@ -1,6 +1,6 @@
 module github.com/trufnetwork/kwil-db/extensions/encoding/borsh
 
-go 1.23.5
+go 1.24.0
 
 replace github.com/trufnetwork/kwil-db/core => ../../../core
 
@@ -13,7 +13,6 @@ require (
 )
 
 require (
-	github.com/ethereum/go-ethereum v1.14.13 // indirect
+	github.com/ethereum/go-ethereum v1.17.0 // indirect
 	github.com/holiman/uint256 v1.3.2 // indirect
-
 )
